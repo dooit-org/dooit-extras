@@ -11,7 +11,7 @@ A widget to show today's date
 | bg            | `theme.primary`     | Color to show the background in, defaults to `theme.primary` or `accent` based on theme  |
 
 ::: tip
-Check out [strfmt time cheetsheat](https://strftime.org/) for formats
+Check out [strfmt time cheetsheat](https://strftime.org/) for formats, or paste one like `%b %d` into the [aarrange strftime tester](https://aarrange.com/strftime) to see the date it writes
 :::
 
 
