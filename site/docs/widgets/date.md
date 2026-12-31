@@ -6,12 +6,12 @@ A widget to show today's date
 | ------------- | :----------------:  | :----------------------------------------------------------------------------------------|
 | api           |                     | The api object provided within the function                                              |
 | fmt           | `" {} "`            | Specify how the text should be formatted, `{}` represents the value that'll be displayed |
-| format        | `"%b %d"`           | Format to show the clock in, by default it shows in hh:mm:ss format                      |
+| format        | `"%b %d"`           | Format to show the date in, by default it shows the short month and the day, `Dec 26`    |
 | fg            | `theme.foreground1`| Color to show the text in, defaults to `theme.foreground1` or `white` based on theme    |
 | bg            | `theme.primary`     | Color to show the background in, defaults to `theme.primary` or `accent` based on theme  |
 
 ::: tip
-Check out [strfmt time cheetsheat](https://strftime.org/) for formats
+Check out [strfmt time cheetsheat](https://strftime.org/) for formats, or paste one like `%b %d` into the [aarrange strftime tester](https://aarrange.com/strftime) to see the date it writes
 :::
 
 
